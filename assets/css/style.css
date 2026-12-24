@@ -292,6 +292,7 @@ footer .brand { white-space:normal; font-size:1.05rem; line-height:1.25; }
 /* ===== 15. Icons ===== */
 svg.i { width:1.1em; height:1.1em; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; vertical-align:-.18em; flex:none; }
 .fab svg.i { width:22px; height:22px; margin:0; }
+.fab svg.wa-ico { width:26px; height:26px; fill:currentColor; stroke:none; margin:0; }
 .arr svg.i { margin:0 0 0 4px; }
 
 /* ===== 16. SEO content: breadcrumbs, popular links, FAQ, no-JS list ===== */

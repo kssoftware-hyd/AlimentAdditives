@@ -40,7 +40,7 @@ function productCard(p, i, q, photo) {
 /* ===== Home page: first six categories ===== */
 function renderHomeProducts() {
   const el = document.getElementById("home-cats");
-  if (el) { el.innerHTML = PRODUCTS.slice(0, 6).map((p) => productCard(p)).join(""); hydrateIcons(el); }
+  if (el) { el.innerHTML = PRODUCTS.slice(0, 6).map((p) => productCard(p, 0, "", true)).join(""); hydrateIcons(el); }
 }
 
 /* ===== Products page: filter chips, search, grid ===== */
